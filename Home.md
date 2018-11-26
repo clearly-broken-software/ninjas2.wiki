@@ -1,7 +1,7 @@
 # Ninjas 2
 ####  *a 'Clearly Broken :tm:'  Sample Slicer*
 Rewrite of Ninjas, a sample slicer audio plugin.
-This plugin uses the [DPF](https://github.com/DISTRHO/DPF) for the creation of audio plugins in [lv2](http://lv2plug.in/), vst2 and dssi formats. 
+This plugin uses the [DPF](https://github.com/DISTRHO/DPF) framework for the creation of audio plugins in [lv2](http://lv2plug.in/), vst2 and dssi formats. 
 A stand alone [jack](http://jackaudio.org/) app is also compiled
 
 #### Goal: 
